@@ -1,4 +1,4 @@
-# zynex-ai-assistant-
+# ai-assistant
 A Python-powered desktop voice assistant with a modern CustomTkinter GUI. Supports real-time speech recognition, text-to-speech feedback, hands-free web automation, and system control on Windows.
 An intelligent, voice-controlled desktop assistant built with Python
 1) Features
